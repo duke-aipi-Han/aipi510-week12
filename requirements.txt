@@ -1,9 +1,9 @@
 numpy
 pandas
-matplotlib
-seaborn
+# matplotlib
+# seaborn
 # requests
-dotenv
+# dotenv
 ipykernel
 # scipy
 scikit-learn
